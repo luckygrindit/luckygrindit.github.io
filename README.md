@@ -1,2 +1,2 @@
 # luckygrindit.github.io
-LUCKY GRIND IT apps: privacy policies and support paes
+LUCKY GRIND IT apps: privacy policies and support pages
