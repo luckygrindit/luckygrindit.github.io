@@ -1,0 +1,45 @@
+{
+  "note": "Files that existed before the Astro rebuild (hashes of commit d914333). They are served from public/ and must reach dist/ byte for byte unchanged.",
+  "files": [
+    {
+      "path": "savetoday/delete-data/index.html",
+      "sha256": "5596cc8aa376ce5adc8c93ea2513b638bf0550d56d6844a791c5e4b211f08461"
+    },
+    {
+      "path": "savetoday/privacy/index.html",
+      "sha256": "88b40f973ca5b25c72bf04a597c7c08bbffe6dadda9bf25a3bbe1afcb95b5795"
+    },
+    {
+      "path": "style.css",
+      "sha256": "12db4e9b9d8b38c4c0c9c3e5e49d28762205a1467a845cdc1ce7da39458130c5"
+    },
+    {
+      "path": "tolonglah/CHANGES-20261209.md",
+      "sha256": "fdea2f1ba01b9cc2b6b868db29dc3e9aeb2a55a1f6d70181c8cf20eacd858241"
+    },
+    {
+      "path": "tolonglah/delete-account/index.html",
+      "sha256": "e829358c71053904150f7f26689e1f1713590e0ebe1bfeb0986ba9ade87c30ab"
+    },
+    {
+      "path": "tolonglah/favicon.png",
+      "sha256": "3ac648a24f108a5551fd8d13cc25aba7ebb1eb0c95c57f6988429db9e418f786"
+    },
+    {
+      "path": "tolonglah/legal.css",
+      "sha256": "dd38adab01ed423d695785d845e7709c2d807dfca487d7fe74d3073e6dc7bed7"
+    },
+    {
+      "path": "tolonglah/legal.js",
+      "sha256": "9f2037b05df7aaefb930f45ef3a2420c7f84b21ae4a6ef14dfc2802a4b042bd5"
+    },
+    {
+      "path": "tolonglah/privacy/index.html",
+      "sha256": "70d6ecf80652d0eaa22fce0aa57177f055c94b605614f14a1bd23038ffb5ffad"
+    },
+    {
+      "path": "tolonglah/terms/index.html",
+      "sha256": "3bb0a10c80cb8ddad91ce158a4cdaa4ab7bd413dca0524e03a338ae375c146ec"
+    }
+  ]
+}

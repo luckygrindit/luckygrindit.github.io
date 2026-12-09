@@ -1,0 +1,335 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import PhoneFrame from '../../components/PhoneFrame.astro';
+import PlayBadge from '../../components/PlayBadge.astro';
+import Icon from '../../components/Icon.astro';
+import { dictionaries, tlLangs, tlPath, langTags, legalPath } from '../../i18n/index.js';
+
+import scrHome from '../../assets/screens/tl-home.png';
+import scrVideos from '../../assets/screens/tl-videos.png';
+import scrCategories from '../../assets/screens/tl-categories.png';
+import scrChat from '../../assets/screens/tl-chat.png';
+import scrOrder from '../../assets/screens/tl-order.png';
+import scrSellerToday from '../../assets/screens/tl-seller-today.png';
+import scrSellerShop from '../../assets/screens/tl-seller-shop.png';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: undefined }, props: { lang: 'zh' } },
+    { params: { lang: 'en' }, props: { lang: 'en' } },
+    { params: { lang: 'ms' }, props: { lang: 'ms' } },
+  ];
+}
+
+const { lang } = Astro.props;
+const t = dictionaries[lang];
+const ogLocales = { zh: 'zh_CN', en: 'en_MY', ms: 'ms_MY' };
+
+const categories = [
+  'aircond', 'plumbing', 'cleaning', 'repair', 'renovation', 'car',
+  'moving', 'computer', 'family', 'pet', 'beauty', 'tuition',
+] as const;
+const trustIcons = ['shield', 'license', 'sos', 'flag', 'wallet'] as const;
+const sellerIcons = ['video', 'shop', 'gift'] as const;
+const stepScreens = [[scrHome], [scrVideos, scrChat], [scrOrder]];
+---
+<Base
+  lang={langTags[lang]}
+  title={t.meta.title}
+  description={t.meta.description}
+  ogImage={`/og/tolonglah-${lang}.jpg`}
+  ogAlt={t.meta.ogAlt}
+  ogLocale={ogLocales[lang]}
+  alternates={tlLangs.map((l) => ({ lang: langTags[l], href: tlPath(l) }))}
+  xDefault={tlPath('en')}
+>
+  <a class="skip" href="#main">{t.nav.findPro}</a>
+  <Header t={t} lang={lang} />
+
+  <main id="main">
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill">{t.hero.tag}</p>
+          <h1>{t.hero.title}</h1>
+          <p class="lead">{t.hero.subtitle}</p>
+          <div class="cta">
+            <PlayBadge small={t.play.small} label={t.play.soon} />
+            <a class="btn btn-ghost" href="#providers">{t.hero.proButton}<Icon name="arrow" size={18} /></a>
+          </div>
+          <p class="reassure"><Icon name="check" size={18} />{t.hero.reassure}</p>
+        </div>
+        <div class="hero-phones" aria-hidden="false">
+          <PhoneFrame class="ph-back" src={scrCategories} alt={t.hero.screenCategories} maxWidth={260} sizes="(max-width: 40rem) 42vw, 260px" priority />
+          <PhoneFrame class="ph-front" src={scrHome} alt={t.hero.screenHome} maxWidth={290} sizes="(max-width: 40rem) 46vw, 290px" priority />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Categories -->
+    <section class="cats" id="find" aria-labelledby="cats-title">
+      <div class="wrap">
+        <div class="cats-head">
+          <div>
+            <p class="kicker">{t.cats.kicker}</p>
+            <h2 id="cats-title" class="section-title">{t.cats.title}</h2>
+          </div>
+          <p class="cats-more">{t.cats.more}</p>
+        </div>
+      </div>
+      <ul class="cat-row" role="list">
+        {categories.map((c) => (
+          <li class="cat">
+            <span class="cat-icon"><Icon name={c} size={28} /></span>
+            <span class="cat-name">{t.cats.items[c]}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- 3. How it works -->
+    <section class="section how" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="kicker">{t.how.kicker}</p>
+        <h2 id="how-title" class="section-title">{t.how.title}</h2>
+        <ol class="steps">
+          {t.how.steps.map((s: any, i: number) => (
+            <li class:list={['step', { flip: i % 2 === 1 }]}>
+              <div class:list={['step-media', { pair: stepScreens[i].length > 1 }]}>
+                {stepScreens[i].map((src, j) => (
+                  <PhoneFrame src={src} alt={j === 0 ? s.alt : ''} maxWidth={250} sizes="(max-width: 40rem) 44vw, 250px" />
+                ))}
+              </div>
+              <div class="step-copy">
+                <span class="step-no">{String(i + 1).padStart(2, '0')}</span>
+                <h3>{s.title}</h3>
+                <p>{s.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Trust -->
+    <section class="section trust" aria-labelledby="trust-title">
+      <div class="wrap trust-grid">
+        <div class="trust-intro">
+          <p class="kicker">{t.trust.kicker}</p>
+          <h2 id="trust-title" class="section-title">{t.trust.title}</h2>
+          <p class="trust-lead">{t.trust.lead}</p>
+        </div>
+        <ul class="trust-list" role="list">
+          {t.trust.points.map((p: any, i: number) => (
+            <li>
+              <span class="trust-icon"><Icon name={trustIcons[i]} /></span>
+              <div>
+                <h3>{p.title}</h3>
+                <p>{p.body}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Providers -->
+    <section class="section seller" id="providers" aria-labelledby="seller-title">
+      <div class="wrap seller-grid">
+        <div class="seller-copy">
+          <p class="kicker">{t.seller.kicker}</p>
+          <h2 id="seller-title" class="seller-title"><span class="red">{t.seller.titleA}</span> {t.seller.titleB}</h2>
+          <p class="seller-lead">{t.seller.lead}</p>
+          <ul class="seller-points" role="list">
+            {t.seller.points.map((p: any, i: number) => (
+              <li>
+                <span class="sp-icon"><Icon name={sellerIcons[i]} size={22} /></span>
+                <div><h3>{p.title}</h3><p>{p.body}</p></div>
+              </li>
+            ))}
+          </ul>
+          <div class="seller-cta">
+            <a class="btn btn-red" href="#download">{t.seller.cta}</a>
+            <span class="note">{t.seller.ctaNote}</span>
+          </div>
+        </div>
+        <div class="seller-phones">
+          <PhoneFrame class="sp-a" src={scrSellerToday} alt={t.seller.altToday} maxWidth={260} sizes="(max-width: 40rem) 44vw, 260px" />
+          <PhoneFrame class="sp-b" src={scrSellerShop} alt={t.seller.altShop} maxWidth={260} sizes="(max-width: 40rem) 44vw, 260px" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="kicker">{t.faq.kicker}</p>
+          <h2 id="faq-title" class="section-title">{t.faq.title}</h2>
+        </div>
+        <div class="faq-list">
+          {t.faq.items.map((f: any, i: number) => (
+            <details open={i === 0}>
+              <summary>{f.q}<span class="pm" aria-hidden="true"></span></summary>
+              <p>
+                {f.a}
+                {f.link && <> <a href={legalPath('delete-account', lang)}>{f.link}</a></>}
+              </p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Download -->
+    <section class="download-wrap" id="download" aria-labelledby="dl-title">
+      <div class="wrap">
+        <div class="download">
+          <div class="dl-copy">
+            <h2 id="dl-title">{t.download.title}</h2>
+            <p>{t.download.body}</p>
+            <PlayBadge small={t.play.small} label={t.play.soon} tone="light" />
+          </div>
+          <div class="dl-phone">
+            <PhoneFrame src={scrOrder} alt={t.download.alt} maxWidth={250} sizes="(max-width: 40rem) 60vw, 250px" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer t={t} lang={lang} />
+</Base>
+
+<style>
+  /* Hero */
+  .hero {
+    overflow: hidden;
+    background:
+      radial-gradient(60rem 30rem at 85% 30%, var(--red-50), transparent 60%),
+      linear-gradient(#fff, var(--warm));
+  }
+  .hero-grid { display: grid; gap: 3rem; align-items: center; padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(3rem, 7vw, 5rem); }
+  .pill {
+    display: inline-block; margin-bottom: 1.25rem; padding: .35rem .85rem;
+    border-radius: 999px; background: var(--teal-50); color: var(--teal);
+    font-size: .875rem; font-weight: 700;
+  }
+  h1 { font-size: clamp(2.2rem, 6.4vw, 4rem); font-weight: 800; line-height: 1.08; max-width: 15ch; }
+  :global(html[lang="zh-CN"]) h1 { max-width: 12em; }
+  .lead { margin-top: 1.25rem; max-width: 36rem; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.2rem); }
+  .cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+  .cta .btn { min-height: 3.5rem; border-radius: .9rem; }
+  .reassure { display: flex; align-items: flex-start; gap: .5rem; margin-top: 1.25rem; color: var(--muted); font-size: .9rem; }
+  .reassure :global(svg) { flex: none; margin-top: .15rem; color: var(--teal); }
+  .hero-phones { position: relative; display: flex; justify-content: center; align-items: flex-end; min-height: 20rem; padding-inline: 1rem; }
+  .hero-phones :global(.ph-back) { width: 44%; transform: translate(14%, -6%) rotate(-7deg); opacity: .98; }
+  .hero-phones :global(.ph-front) { width: 50%; z-index: 1; transform: translate(-8%, 4%) rotate(4deg); }
+
+  /* Categories */
+  .cats { padding-block: clamp(3.5rem, 8vw, 5.5rem) 1rem; }
+  .cats-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 2rem; }
+  .cats-more { color: var(--muted); font-weight: 600; }
+  .cat-row {
+    display: grid; grid-auto-flow: column; grid-auto-columns: 7.5rem; gap: .75rem;
+    margin: 2rem 0 0; padding: .25rem max(1.25rem, calc((100% - var(--wrap)) / 2)) 1.25rem;
+    list-style: none; overflow-x: auto; scroll-snap-type: x mandatory;
+    scroll-padding-inline: max(1.25rem, calc((100% - var(--wrap)) / 2));
+    scrollbar-width: thin;
+  }
+  .cat {
+    display: grid; justify-items: center; align-content: start; gap: .65rem;
+    padding: 1.1rem .5rem 1rem; border: 1px solid var(--line); border-radius: 1.25rem;
+    background: #fff; text-align: center; scroll-snap-align: start;
+  }
+  .cat-icon { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--teal-50); color: var(--teal); }
+  .cat-name { font-size: .875rem; font-weight: 600; line-height: 1.3; }
+
+  /* How it works */
+  .steps { display: grid; gap: clamp(3rem, 8vw, 5.5rem); margin: clamp(2.5rem, 6vw, 4rem) 0 0; padding: 0; list-style: none; }
+  .step { display: grid; gap: 2rem; align-items: center; }
+  .step-media {
+    display: flex; justify-content: center; gap: 1rem;
+    padding: clamp(1.75rem, 5vw, 3rem) 1rem; border-radius: 2rem; background: var(--warm);
+  }
+  .step-media :global(.phone) { width: 58%; }
+  .step-media.pair :global(.phone) { width: 46%; }
+  .step-media.pair :global(.phone:last-child) { margin-top: 2.5rem; }
+  .step-no { display: block; margin-bottom: .75rem; color: var(--red); font-size: 1rem; font-weight: 800; letter-spacing: .06em; }
+  .step-copy h3 { font-size: clamp(1.5rem, 3.4vw, 2rem); }
+  .step-copy p { margin-top: .85rem; max-width: 30rem; color: var(--muted); font-size: 1.0625rem; }
+
+  /* Trust */
+  .trust { border-top: 1px solid var(--line); }
+  .trust-grid { display: grid; gap: 2.5rem; }
+  .trust-lead { margin-top: 1.25rem; max-width: 30rem; color: var(--muted); font-size: 1.125rem; }
+  .trust-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .trust-list li { display: grid; grid-template-columns: auto 1fr; gap: 1rem; padding-block: 1.35rem; border-bottom: 1px solid var(--line); }
+  .trust-icon { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: .8rem; background: var(--teal); color: #fff; }
+  .trust-list h3 { font-size: 1.125rem; }
+  .trust-list p { margin-top: .25rem; color: var(--muted); }
+
+  /* Providers */
+  .seller { background: var(--warm); overflow: hidden; }
+  .seller-grid { display: grid; gap: 3rem; align-items: center; }
+  .seller-title { font-size: clamp(2.4rem, 7vw, 4.25rem); font-weight: 800; line-height: 1.05; }
+  .seller-title .red { color: var(--red); }
+  .seller-lead { margin-top: 1.25rem; max-width: 32rem; color: var(--muted); font-size: 1.125rem; }
+  .seller-points { display: grid; gap: 1.25rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+  .seller-points li { display: grid; grid-template-columns: auto 1fr; gap: 1rem; }
+  .sp-icon { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #fff; color: var(--red); box-shadow: 0 1px 3px rgb(0 0 0 / .08); }
+  .seller-points h3 { font-size: 1.0625rem; }
+  .seller-points p { margin-top: .2rem; color: var(--muted); }
+  .seller-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-top: 2.25rem; }
+  .note { color: var(--muted); font-size: .9rem; }
+  .seller-phones { display: flex; justify-content: center; gap: 1rem; }
+  .seller-phones :global(.phone) { width: 46%; }
+  .seller-phones :global(.sp-b) { margin-top: 3rem; }
+
+  /* FAQ */
+  .faq-grid { display: grid; gap: 2rem; }
+  .faq-list { border-top: 1px solid var(--line); }
+  details { border-bottom: 1px solid var(--line); }
+  summary {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding-block: 1.25rem; cursor: pointer; list-style: none;
+    font-size: 1.0625rem; font-weight: 700;
+  }
+  summary::-webkit-details-marker { display: none; }
+  .pm { position: relative; flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%; background: var(--warm); }
+  .pm::before, .pm::after { content: ""; position: absolute; left: 50%; top: 50%; width: .75rem; height: 2px; border-radius: 2px; background: var(--ink); transform: translate(-50%, -50%); }
+  .pm::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .2s; }
+  details[open] .pm::after { transform: translate(-50%, -50%) rotate(0deg); }
+  details p { padding-bottom: 1.35rem; max-width: 42rem; color: var(--muted); }
+  details a { color: var(--teal); font-weight: 600; text-underline-offset: .2em; }
+
+  /* Download */
+  .download-wrap { padding-bottom: clamp(4rem, 9vw, 6rem); }
+  .download {
+    display: grid; gap: 2rem; overflow: hidden;
+    padding: clamp(2rem, 6vw, 3.5rem) clamp(1.5rem, 6vw, 4rem) 0;
+    border-radius: 2rem; background: var(--teal); color: #fff;
+  }
+  .dl-copy h2 { font-size: clamp(1.6rem, 4vw, 2.4rem); max-width: 18ch; }
+  .dl-copy p { margin: 1rem 0 1.75rem; max-width: 28rem; color: #C9E0DC; }
+  .dl-phone { display: flex; justify-content: center; margin-bottom: -5rem; }
+  .dl-phone :global(.phone) { width: 62%; }
+
+  @media (min-width: 52rem) {
+    .hero-grid { grid-template-columns: 1.05fr 1fr; }
+    .hero-phones { min-height: 34rem; }
+    .cat-row { grid-auto-flow: row; grid-template-columns: repeat(6, 1fr); padding-inline: 0; width: min(100% - 2.5rem, var(--wrap)); margin-inline: auto; overflow: visible; }
+    .step { grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); }
+    .step.flip .step-media { order: 2; }
+    .trust-grid { grid-template-columns: .9fr 1.1fr; gap: 4rem; align-items: start; }
+    .trust-intro { position: sticky; top: 6rem; }
+    .seller-grid { grid-template-columns: 1.1fr 1fr; gap: 4rem; }
+    .faq-grid { grid-template-columns: .8fr 1.2fr; gap: 4rem; }
+    .download { grid-template-columns: 1.3fr 1fr; align-items: center; padding-bottom: 0; }
+    .dl-copy { padding-bottom: 3.5rem; }
+    .dl-phone { align-self: end; margin-bottom: -6rem; padding-top: 1rem; }
+  }
+</style>

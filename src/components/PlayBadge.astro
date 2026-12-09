@@ -1,0 +1,25 @@
+---
+// Google Play button. Without href it shows as "coming soon" and is not a link.
+interface Props { small: string; label: string; href?: string; tone?: 'dark' | 'light' }
+const { small, label, href, tone = 'dark' } = Astro.props;
+const Tag = href ? 'a' : 'span';
+---
+<Tag class:list={['play', tone]} href={href} rel={href ? 'noopener' : undefined} aria-disabled={href ? undefined : 'true'}>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.4c-.3.3-.4.7-.4 1.2v16.8c0 .5.1.9.4 1.2l9.4-9.6-9.4-9.6zm10.6 8.4 2.6-2.6L5.9 1.6c-.3-.2-.6-.2-.9-.2l10.2 9.4zm0 2.4L5 22.6c.3 0 .6 0 .9-.2l11.9-6.6-2.6-2.6zm5.1-2.9-2.8-1.6-2.9 2.9 2.9 2.9 2.8-1.6c.9-.5.9-1.9 0-2.6z"/></svg>
+  <span class="txt"><small>{small}</small><strong>{label}</strong></span>
+</Tag>
+
+<style>
+  .play {
+    display: inline-flex; align-items: center; gap: .7rem;
+    min-height: 3.5rem; padding: .45rem 1.35rem .45rem 1rem;
+    border-radius: .9rem; text-decoration: none; line-height: 1.15;
+  }
+  .play svg { width: 1.55rem; height: 1.55rem; flex: none; }
+  .play small { display: block; font-size: .72rem; opacity: .8; }
+  .play strong { display: block; font-size: 1.05rem; }
+  .dark { background: var(--ink); color: #fff; }
+  .light { background: #fff; color: var(--ink); }
+  a.dark:hover { background: #2c3236; }
+  .play[aria-disabled] { cursor: default; }
+</style>

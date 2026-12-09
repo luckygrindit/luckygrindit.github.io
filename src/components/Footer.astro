@@ -1,0 +1,61 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/icons/tolonglah.png';
+import { legalPath, contactEmail } from '../i18n/index.js';
+
+interface Props { t: any; lang: string }
+const { t, lang } = Astro.props;
+---
+<footer class="foot">
+  <div class="wrap cols">
+    <div class="about">
+      <p class="brand"><Image src={logo} alt="" width={32} height={32} densities={[1, 2]} format="webp" /><span>Tolong<b>Lah</b></span></p>
+      <p class="muted">{t.footer.about}</p>
+    </div>
+    <nav aria-label={t.footer.buyers}>
+      <h2>{t.footer.buyers}</h2>
+      <a href="#find">{t.nav.findPro}</a>
+      <a href="#faq">{t.nav.faq}</a>
+    </nav>
+    <nav aria-label={t.footer.providers}>
+      <h2>{t.footer.providers}</h2>
+      <a href="#providers">{t.nav.becomePro}</a>
+    </nav>
+    <nav aria-label={t.footer.company}>
+      <h2>{t.footer.company}</h2>
+      <a href="/">LUCKY GRIND IT</a>
+      <a href={legalPath('privacy', lang)}>{t.footer.privacy}</a>
+      <a href={legalPath('terms', lang)}>{t.footer.terms}</a>
+      <a href={legalPath('delete-account', lang)}>{t.footer.delete}</a>
+      <a href={`mailto:${contactEmail}`}>{t.footer.contact}<span class="email">{contactEmail}</span></a>
+    </nav>
+  </div>
+  <div class="wrap legal">
+    <p>{t.footer.rights}</p>
+  </div>
+</footer>
+
+<style>
+  .foot { background: var(--footer); color: #C7CFCD; font-size: .9375rem; }
+  .cols {
+    display: grid; gap: 2.25rem 2rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-block: 3.5rem 2.5rem;
+  }
+  .about { grid-column: 1 / -1; max-width: 22rem; }
+  nav:last-child { grid-column: 1 / -1; }
+  .brand { display: flex; align-items: center; gap: .5rem; margin-bottom: .75rem; color: #fff; font-size: 1.2rem; font-weight: 800; letter-spacing: -.02em; }
+  .brand img { width: 2rem; height: 2rem; border-radius: .5rem; }
+  .brand b { color: #FF7A6B; font-weight: inherit; }
+  .muted { color: #9AA6A4; }
+  nav { display: grid; align-content: start; gap: .15rem; }
+  h2 { margin-bottom: .5rem; color: #fff; font-size: .8125rem; letter-spacing: .08em; text-transform: uppercase; }
+  nav a { padding-block: .35rem; text-decoration: none; overflow-wrap: anywhere; }
+  nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: .2em; }
+  .email { display: block; color: #9AA6A4; font-size: .875rem; }
+  .legal { padding-block: 1.25rem 2rem; border-top: 1px solid rgb(255 255 255 / .1); color: #8A9694; font-size: .875rem; }
+  @media (min-width: 52rem) {
+    .cols { grid-template-columns: 1.6fr 1fr 1fr 1.3fr; }
+    .about, nav:last-child { grid-column: auto; }
+  }
+</style>

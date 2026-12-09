@@ -1,0 +1,4 @@
+# Legacy pages are published byte for byte; never convert their line endings.
+public/savetoday/** -text
+public/tolonglah/** -text
+public/style.css -text

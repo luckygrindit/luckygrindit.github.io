@@ -1,2 +1,17 @@
 # luckygrindit.github.io
-LUCKY GRIND IT apps: privacy policies and support pages
+LUCKY GRIND IT apps: company site, TolongLah intro page, privacy policies and support pages.
+
+Built with [Astro](https://astro.build). Node 24.
+
+```
+npm install
+npm run build        # builds into dist/
+npm run check:urls   # legacy pages must be in dist/ byte for byte unchanged
+npm run preview      # http://localhost:4321
+```
+
+- `src/pages/index.astro`: company homepage (English).
+- `src/pages/tolonglah/[...lang].astro`: TolongLah page at `/tolonglah/` (zh), `/tolonglah/en/`, `/tolonglah/ms/`.
+- `src/i18n/*.json`: all page text.
+- `public/`: files copied as is. The legal pages (`tolonglah/privacy`, `terms`, `delete-account`) and `savetoday/` live here and must not be edited by the site build. `scripts/legacy-files.json` holds their hashes.
+- Deploy: `.github/workflows/deploy.yml` (needs Settings → Pages → Source = GitHub Actions).

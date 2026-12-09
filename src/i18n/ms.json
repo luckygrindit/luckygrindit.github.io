@@ -1,0 +1,169 @@
+{
+  "langName": "Bahasa Melayu",
+  "langShort": "BM",
+  "meta": {
+    "title": "TolongLah · Penyedia servis tempatan disahkan di Malaysia, Singapura dan Brunei",
+    "description": "Cari penyedia tempatan yang disahkan untuk aircond, paip, pembersihan, pembaikan, pindah rumah dan banyak lagi. Tonton hasil kerja dalam video pendek, kemudian sembang, buat pesanan dan ikuti perkembangan dalam aplikasi. Penyedia bayar yuran bulanan tetap dengan komisen 0%.",
+    "ogAlt": "Aplikasi servis tempatan TolongLah"
+  },
+  "nav": {
+    "findPro": "Cari penyedia",
+    "becomePro": "Jadi penyedia",
+    "faq": "Soalan lazim",
+    "download": "Muat turun",
+    "menu": "Menu",
+    "language": "Bahasa",
+    "home": "Laman utama TolongLah"
+  },
+  "play": {
+    "small": "Google Play",
+    "soon": "Akan datang"
+  },
+  "hero": {
+    "tag": "Malaysia · Singapura · Brunei",
+    "title": "Cari penyedia disahkan berdekatan. Lihat hasil kerja dahulu.",
+    "subtitle": "Aircond, paip, pembersihan, pembaikan, pindah rumah dan banyak lagi. Lihat penyedia tempatan yang disahkan di TolongLah, tonton hasil kerja mereka dalam video pendek, kemudian sembang, buat pesanan dan ikuti perkembangan dalam satu aplikasi.",
+    "proButton": "Saya penyedia",
+    "reassure": "Percuma untuk pelanggan · Bayar terus kepada penyedia · Tiada komisen",
+    "screenHome": "Skrin utama aplikasi TolongLah",
+    "screenCategories": "Skrin kategori servis aplikasi TolongLah"
+  },
+  "cats": {
+    "kicker": "Perkhidmatan",
+    "title": "Bantuan untuk setiap kerja di rumah.",
+    "more": "26 kategori, lebih 200 perkhidmatan",
+    "items": {
+      "aircond": "Aircond & perkakas",
+      "plumbing": "Paip & elektrik",
+      "cleaning": "Pembersihan & perosak",
+      "repair": "Pemasangan & pembaikan",
+      "renovation": "Ubah suai & binaan",
+      "car": "Kereta & motosikal",
+      "moving": "Pengangkutan & pindah",
+      "computer": "Komputer & telefon",
+      "family": "Penjagaan keluarga",
+      "pet": "Penjagaan haiwan",
+      "beauty": "Kecantikan & dandanan",
+      "tuition": "Kelas & tuisyen"
+    }
+  },
+  "how": {
+    "kicker": "Cara guna",
+    "title": "Cari penyedia yang sesuai dalam tiga langkah",
+    "steps": [
+      {
+        "title": "Pilih servis dan kawasan",
+        "body": "Pilih negara dan kawasan, kemudian lihat mengikut kategori atau cari terus, contohnya \"aircond\" atau \"tukang paip\".",
+        "alt": "Skrin utama TolongLah dengan carian dan kategori"
+      },
+      {
+        "title": "Lihat hasil kerja, kemudian sembang",
+        "body": "Tonton video pendek dan siaran penyedia untuk melihat kerja yang pernah dibuat. Terangkan masalah, masa dan lokasi dalam sembang, dan setuju tentang skop serta sebut harga.",
+        "alt": "Skrin video pendek dan sembang TolongLah"
+      },
+      {
+        "title": "Pesan, ikuti dan sahkan siap",
+        "body": "Butiran pesanan menunjukkan sama ada penyedia sudah menerima kerja dan perkembangannya. Selepas siap, semak kerja, sahkan siap dan beri ulasan. Hanya pesanan yang disahkan siap boleh diulas.",
+        "alt": "Skrin butiran pesanan pelanggan TolongLah"
+      }
+    ]
+  },
+  "trust": {
+    "kicker": "Lebih tenang",
+    "title": "Setiap penyedia disemak dahulu.",
+    "lead": "TolongLah fokus pada satu perkara: membantu anda mencari penyedia tempatan yang boleh dipercayai. Kami tidak mengendalikan wang anda, tetapi kami teliti siapa yang boleh menerima kerja.",
+    "points": [
+      {
+        "title": "Penyedia disahkan",
+        "body": "Penjual menyerahkan dokumen identiti atau syarikat dan mesti diluluskan sebelum boleh menerima kerja."
+      },
+      {
+        "title": "Lesen disemak dahulu",
+        "body": "Servis yang memerlukan lesen di sisi undang-undang, seperti kerja elektrik, kawalan perosak dan ejen hartanah, perlu lesen yang diluluskan dahulu."
+      },
+      {
+        "title": "SOS dalam setiap pesanan",
+        "body": "Buka pendail dengan nombor kecemasan tempatan terisi, kongsi lokasi atau maklumkan TolongLah."
+      },
+      {
+        "title": "Boleh buat laporan",
+        "body": "Laporkan akaun, siaran, ulasan atau sembang yang mencurigakan pada bila-bila masa. Pentadbir akan menyemaknya."
+      },
+      {
+        "title": "Kami tidak pegang bayaran",
+        "body": "Anda bayar terus kepada penyedia. TolongLah tidak mengutip wang itu dan tidak mengambil komisen."
+      }
+    ]
+  },
+  "seller": {
+    "kicker": "Untuk penyedia dan syarikat servis",
+    "titleA": "Komisen 0%.",
+    "titleB": "Yuran bulanan tetap.",
+    "lead": "Semua bayaran pelanggan untuk kerja anda adalah milik anda. Biar hasil kerja bercakap, dan biar pelanggan berdekatan datang kepada anda.",
+    "points": [
+      {
+        "title": "Dapat pelanggan melalui video dan siaran",
+        "body": "Rakam kerja yang pernah anda buat. Pelanggan berdekatan yang perlukan bantuan sama boleh terus minta sebut harga."
+      },
+      {
+        "title": "Kedai dan ruang kerja sendiri",
+        "body": "Halaman kedai memaparkan servis dan hasil kerja. Ruang kerja menghimpunkan sebut harga, pesanan dan pelanggan."
+      },
+      {
+        "title": "Percubaan percuma 30 hari",
+        "body": "Penjual baharu mendapat 30 hari percuma selepas disahkan. Tiada caj automatik."
+      }
+    ],
+    "cta": "Mohon jadi penyedia",
+    "ctaNote": "Aplikasi akan datang",
+    "altToday": "Skrin ruang kerja penjual TolongLah hari ini",
+    "altShop": "Skrin kedai penjual TolongLah"
+  },
+  "faq": {
+    "kicker": "Soalan lazim",
+    "title": "Soalan yang mungkin anda ada",
+    "items": [
+      {
+        "q": "Adakah pelanggan perlu bayar kepada TolongLah?",
+        "a": "Tidak. Melayari, bersembang dan membuat pesanan adalah percuma. Anda hanya bayar penyedia untuk kerja itu."
+      },
+      {
+        "q": "Bagaimana saya bayar penyedia?",
+        "a": "Anda setuju harga dengan penyedia dan bayar terus kepada mereka di luar aplikasi. TolongLah tidak mengutip wang itu dan tidak mengambil komisen. Sahkan sebut harga dan cara bayaran sebelum membuat pesanan."
+      },
+      {
+        "q": "Bagaimana penyedia disahkan?",
+        "a": "Penjual mesti berumur 18 tahun ke atas dan menyerahkan dokumen identiti atau syarikat untuk disemak oleh TolongLah. Servis yang memerlukan lesen di sisi undang-undang juga perlu lesen yang diluluskan."
+      },
+      {
+        "q": "Bagaimana jika ada masalah?",
+        "a": "Bincang dengan penyedia dahulu. Anda juga boleh melaporkan masalah dalam pesanan untuk menghubungi sokongan, atau e-mel luckygrindit.support@gmail.com. Dalam kecemasan, gunakan SOS dalam pesanan."
+      },
+      {
+        "q": "Negara mana yang disokong?",
+        "a": "Malaysia, Singapura dan Brunei. Anda melihat penyedia dan kandungan bagi negara yang dipilih, dan boleh tukar pada bila-bila masa."
+      },
+      {
+        "q": "Bagaimana memadam akaun saya?",
+        "a": "Dalam aplikasi, pergi ke Akaun saya → Tetapan & privasi → Padam akaun, atau mohon melalui e-mel. Permohonan diproses dalam 30 hari.",
+        "link": "Cara memadam akaun"
+      }
+    ]
+  },
+  "download": {
+    "title": "TolongLah akan tiba di Google Play",
+    "body": "Tandakan halaman ini. Pautan muat turun akan diletakkan di sini apabila aplikasi dilancarkan.",
+    "alt": "Skrin butiran pesanan TolongLah"
+  },
+  "footer": {
+    "about": "Platform servis tempatan untuk Malaysia, Singapura dan Brunei. Cari penyedia disahkan dan lihat hasil kerja dahulu.",
+    "buyers": "Pelanggan",
+    "providers": "Penyedia",
+    "company": "Syarikat & undang-undang",
+    "privacy": "Dasar privasi",
+    "terms": "Terma perkhidmatan",
+    "delete": "Padam akaun",
+    "contact": "Hubungi kami",
+    "rights": "© 2026 LUCKY GRIND IT · Malaysia"
+  }
+}

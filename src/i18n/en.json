@@ -1,0 +1,228 @@
+{
+  "langName": "English",
+  "langShort": "EN",
+  "meta": {
+    "title": "TolongLah · Verified local service providers in Malaysia, Singapore and Brunei",
+    "description": "Find verified local providers for air-cond, plumbing, cleaning, repairs, moving and more. Watch their work in short videos, then chat, order and follow progress in the app. Providers pay a fixed monthly fee with 0% commission.",
+    "ogAlt": "TolongLah local services app"
+  },
+  "nav": {
+    "findPro": "Find a provider",
+    "becomePro": "Become a provider",
+    "faq": "FAQ",
+    "download": "Get the app",
+    "menu": "Menu",
+    "language": "Language",
+    "home": "TolongLah home"
+  },
+  "play": {
+    "small": "Google Play",
+    "soon": "Coming soon"
+  },
+  "hero": {
+    "tag": "Malaysia · Singapore · Brunei",
+    "title": "Find verified providers nearby. See their work first.",
+    "subtitle": "Air-cond, plumbing, cleaning, repairs, moving and more. Browse verified local providers on TolongLah, watch their work in short videos, then chat, order and follow progress in one app.",
+    "proButton": "I'm a provider",
+    "reassure": "Free for customers · Pay the provider directly · No commission",
+    "screenHome": "TolongLah app home screen",
+    "screenCategories": "TolongLah app service categories screen"
+  },
+  "cats": {
+    "kicker": "Services",
+    "title": "Help for every job around the home.",
+    "more": "26 categories, over 200 services",
+    "items": {
+      "aircond": "Air-cond & appliances",
+      "plumbing": "Plumbing & electrical",
+      "cleaning": "Cleaning & pest control",
+      "repair": "Installation & repair",
+      "renovation": "Renovation & building",
+      "car": "Cars & motorcycles",
+      "moving": "Transport & moving",
+      "computer": "Computer & phone",
+      "family": "Family care",
+      "pet": "Pet care",
+      "beauty": "Beauty & styling",
+      "tuition": "Lessons & tuition"
+    }
+  },
+  "how": {
+    "kicker": "How it works",
+    "title": "Find the right provider in three steps",
+    "steps": [
+      {
+        "title": "Choose a service and area",
+        "body": "Pick your country and area, then browse by category or search for what you need, like \"air-cond\" or \"plumber\".",
+        "alt": "TolongLah home screen with search and categories"
+      },
+      {
+        "title": "See their work, then chat",
+        "body": "Watch providers' short videos and posts to see jobs they've done. Explain the job, time and place in chat, and agree on the scope and quote.",
+        "alt": "TolongLah short video and chat screens"
+      },
+      {
+        "title": "Order, follow and confirm",
+        "body": "Order details show whether the provider has accepted and how the job is going. When it's done, check the work, confirm completion and leave a review. Only confirmed orders can be reviewed.",
+        "alt": "TolongLah customer order details screen"
+      }
+    ]
+  },
+  "trust": {
+    "kicker": "Peace of mind",
+    "title": "Every provider is reviewed first.",
+    "lead": "TolongLah does one thing: help you find a local provider you can rely on. We never handle your money, but we're careful about who can take jobs.",
+    "points": [
+      {
+        "title": "Verified providers",
+        "body": "Sellers submit identity or company documents and must be approved before they can take jobs."
+      },
+      {
+        "title": "Licences checked first",
+        "body": "Services that legally need a licence, such as electrical work, pest control and property agents, need an approved licence first."
+      },
+      {
+        "title": "SOS in every order",
+        "body": "Open your dialler with the local emergency number filled in, share your location or notify TolongLah."
+      },
+      {
+        "title": "Report anything",
+        "body": "Report a suspicious account, post, review or chat at any time. Our admins will look into it."
+      },
+      {
+        "title": "We don't touch payments",
+        "body": "You pay the provider directly. TolongLah doesn't collect the money or take a cut."
+      }
+    ]
+  },
+  "seller": {
+    "kicker": "For providers and service companies",
+    "titleA": "0% commission.",
+    "titleB": "Fixed monthly fee.",
+    "lead": "Everything your customers pay for the job is yours. Let your work speak, and let nearby customers come to you.",
+    "points": [
+      {
+        "title": "Win jobs with videos and posts",
+        "body": "Film the jobs you've done. Customers nearby who need the same help can ask you for a quote."
+      },
+      {
+        "title": "Your own shop and workspace",
+        "body": "Your shop page shows your services and work. Your workspace keeps quotes, orders and customers in one place."
+      },
+      {
+        "title": "30-day free trial",
+        "body": "New sellers get 30 days free after verification. No automatic charges."
+      }
+    ],
+    "cta": "Apply to be a provider",
+    "ctaNote": "App coming soon",
+    "altToday": "TolongLah seller workspace today screen",
+    "altShop": "TolongLah seller shop screen"
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Questions you might have",
+    "items": [
+      {
+        "q": "Do customers pay TolongLah?",
+        "a": "No. Browsing, chatting and ordering are free. You only pay the provider for the job."
+      },
+      {
+        "q": "How do I pay the provider?",
+        "a": "You agree on the price with the provider and pay them directly, outside the app. TolongLah doesn't collect the money or take commission. Confirm the quote and payment arrangements before you order."
+      },
+      {
+        "q": "How are providers verified?",
+        "a": "Sellers must be 18 or older and submit identity or company documents for TolongLah to review. Services that legally need a licence also need an approved licence."
+      },
+      {
+        "q": "What if something goes wrong?",
+        "a": "Talk to the provider first. You can also report a problem in the order to reach support, or email luckygrindit.support@gmail.com. In an emergency, use SOS in the order."
+      },
+      {
+        "q": "Which countries does it cover?",
+        "a": "Malaysia, Singapore and Brunei. You see providers and content for the country you choose, and you can switch at any time."
+      },
+      {
+        "q": "How do I delete my account?",
+        "a": "In the app, go to My account → Settings & privacy → Delete account, or apply by email. We process requests within 30 days.",
+        "link": "How to delete your account"
+      }
+    ]
+  },
+  "download": {
+    "title": "TolongLah is coming soon to Google Play",
+    "body": "Bookmark this page. The download link will be here when the app is live.",
+    "alt": "TolongLah order details screen"
+  },
+  "footer": {
+    "about": "Local services platform for Malaysia, Singapore and Brunei. Find verified providers and see their work first.",
+    "buyers": "Customers",
+    "providers": "Providers",
+    "company": "Company & legal",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "delete": "Delete account",
+    "contact": "Contact us",
+    "rights": "© 2026 LUCKY GRIND IT · Malaysia"
+  },
+  "company": {
+    "meta": {
+      "title": "LUCKY GRIND IT · Small app studio in Malaysia",
+      "description": "LUCKY GRIND IT is a small app studio in Malaysia. We make TolongLah, SaveToday and Neon Snake for Android."
+    },
+    "nav": {
+      "apps": "Apps",
+      "contact": "Contact"
+    },
+    "hero": {
+      "tag": "App studio · Malaysia",
+      "title": "Small apps for everyday life.",
+      "body": "LUCKY GRIND IT is a small app development studio in Malaysia. We build simple, useful Android apps: finding local help, keeping a daily budget, and a quick game for the break.",
+      "cta": "See our apps"
+    },
+    "appsTitle": "Our apps",
+    "learnMore": "Visit the TolongLah site",
+    "privacy": "Privacy policy",
+    "apps": {
+      "tolonglah": {
+        "tag": "Local services",
+        "intro": "Find verified local service providers in Malaysia, Singapore and Brunei, and see their work before you get in touch.",
+        "points": [
+          "Verified providers across 26 service categories",
+          "Short videos and posts show real work",
+          "Fixed monthly fee and 0% commission for providers"
+        ],
+        "alt": "TolongLah app home screen"
+      },
+      "savetoday": {
+        "tag": "Daily budget & savings",
+        "intro": "Know what you can spend today. SaveToday turns your budget into one simple daily number.",
+        "points": [
+          "See what's left to spend today",
+          "Savings jars for the things you're saving for",
+          "Your records stay on your phone"
+        ],
+        "alt": "SaveToday app today screen"
+      },
+      "neonsnake": {
+        "tag": "Arcade game",
+        "intro": "The classic snake game with a neon glow. Eat, grow and chase your best score.",
+        "points": [
+          "Speeds up as you level up",
+          "Six neon colour themes",
+          "Big on-screen controls"
+        ],
+        "alt": "Neon Snake game screen"
+      }
+    },
+    "contact": {
+      "title": "Get in touch",
+      "body": "Questions, feedback or support for any of our apps:"
+    },
+    "footer": {
+      "legal": "Legal",
+      "rights": "© 2026 LUCKY GRIND IT · Malaysia"
+    }
+  }
+}
