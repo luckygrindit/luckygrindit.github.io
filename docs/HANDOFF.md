@@ -2,6 +2,12 @@
 
 新的记录写在最上面。
 
+## 2026-12-09 · Claude Code · Neon Snake 隐私政策页
+
+- 新增 `/neonsnake/privacy/`（`public/neonsnake/privacy/index.html`，英文，沿用 `public/style.css`，和 SaveToday 隐私页同一样式）。取代原本的 TermsFeed 页；公司首页的 App 卡片和页脚都已改连这个网址。
+- 内容依据 `D:\My Project HTML GAMES\snake-game\app-release-v101-fixed.aab`（Capacitor 包的 HTML 游戏，`com.yourgame.snake`）：只有 INTERNET 权限，没有广告、分析、Firebase 或 Google Play 服务 SDK；只在本机 localStorage 存最高分和颜色主题；读取设备语言、用震动；唯一的网络请求是从 Google Fonts 载入字体。游戏改版（加广告、分析、排行榜等）时这页要跟着改。
+- `npm run check:urls` 已加上这个网址。**还要做**：到 Play Console 把 Neon Snake 的隐私政策网址换成 https://luckygrindit.github.io/neonsnake/privacy/ 。
+
 ## 2026-12-09 · Claude Code · 网站改用 Astro 上线
 
 ### 网站用什么做的
