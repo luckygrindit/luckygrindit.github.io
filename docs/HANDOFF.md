@@ -2,6 +2,15 @@
 
 新的记录写在最上面。
 
+## 2026-12-09 · Claude Code · 默认语言改成英文
+
+- 语言按钮顺序统一为 English、Bahasa Melayu、中文（`src/i18n/index.js` 的 `tlLangs`）。
+- TolongLah 介绍页：`/tolonglah/` 是英文，`/tolonglah/ms/` 马来文，中文移到 `/tolonglah/zh/`。旧的 `/tolonglah/en/` 用 `astro.config.mjs` 的 `redirects` 跳到 `/tolonglah/`（不进 sitemap）。hreflang 的 x-default 是 `/tolonglah/`。
+- 三个 TolongLah 法律页只改了语言按钮顺序，内容没动；没有 `?lang=`/`#` 时 `legal.js` 本来就显示英文。`scripts/legacy-files.json` 里这三页的指纹已更新。
+- `check:urls` 现在也检查 `/tolonglah/` 是英文、`/tolonglah/zh/` 是中文、`/tolonglah/en/` 会跳转。
+- SaveToday 的两个法律页（7 种语言，English 已排第一）没改。
+- 上面 2026-12-09 第一条记录里写的「`/tolonglah/`（中文）、`/tolonglah/en/`」已过时，以这条为准。
+
 ## 2026-12-09 · Claude Code · Neon Snake 隐私政策页
 
 - 新增 `/neonsnake/privacy/`（`public/neonsnake/privacy/index.html`，英文，沿用 `public/style.css`，和 SaveToday 隐私页同一样式）。取代原本的 TermsFeed 页；公司首页的 App 卡片和页脚都已改连这个网址。

@@ -1,5 +1,5 @@
 {
-  "note": "Files that existed before the Astro rebuild (hashes of commit d914333). They are served from public/ and must reach dist/ byte for byte unchanged.",
+  "note": "Legal and legacy files served from public/ that must reach dist/ byte for byte unchanged. Hashes of commit d914333, except the three TolongLah legal pages, whose language buttons were reordered (English, Bahasa Melayu, 中文) on 2026-12-09.",
   "files": [
     {
       "path": "savetoday/delete-data/index.html",
@@ -19,7 +19,7 @@
     },
     {
       "path": "tolonglah/delete-account/index.html",
-      "sha256": "e829358c71053904150f7f26689e1f1713590e0ebe1bfeb0986ba9ade87c30ab"
+      "sha256": "e7517641b797f0de96cdda33f8a7668313005bdad84922d1928a820e83fd8fd0"
     },
     {
       "path": "tolonglah/favicon.png",
@@ -35,11 +35,11 @@
     },
     {
       "path": "tolonglah/privacy/index.html",
-      "sha256": "70d6ecf80652d0eaa22fce0aa57177f055c94b605614f14a1bd23038ffb5ffad"
+      "sha256": "c41f8cb465ecf704bd669ad5cf10c7f0f1d082d6ac8aeaaa0985166371baf503"
     },
     {
       "path": "tolonglah/terms/index.html",
-      "sha256": "3bb0a10c80cb8ddad91ce158a4cdaa4ab7bd413dca0524e03a338ae375c146ec"
+      "sha256": "8a8f778b4b2d5150794eab1a7a74f90c2a9d38e3563193a2301ed90fa1059888"
     }
   ]
 }

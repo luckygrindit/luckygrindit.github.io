@@ -3,13 +3,14 @@ import en from './en.json';
 import ms from './ms.json';
 
 export const dictionaries = { zh, en, ms };
-export const tlLangs = ['zh', 'en', 'ms'];
+/** Order of the language switcher: English, Bahasa Melayu, Chinese. */
+export const tlLangs = ['en', 'ms', 'zh'];
 
 /** BCP 47 tags used in <html lang> and hreflang. */
 export const langTags = { zh: 'zh-CN', en: 'en', ms: 'ms' };
 
-/** URL of the TolongLah page in each language. Chinese is the default at /tolonglah/. */
-export const tlPath = (lang) => (lang === 'zh' ? '/tolonglah/' : `/tolonglah/${lang}/`);
+/** URL of the TolongLah page in each language. English is the default at /tolonglah/. */
+export const tlPath = (lang) => (lang === 'en' ? '/tolonglah/' : `/tolonglah/${lang}/`);
 
 /** Legacy legal pages accept ?lang= and #lang to open in the right language. */
 export const legalPath = (page, lang) => `/tolonglah/${page}/?lang=${lang}#${lang}`;
