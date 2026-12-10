@@ -24,9 +24,7 @@
     "title": "Cari penyedia disahkan berdekatan. Lihat hasil kerja dahulu.",
     "subtitle": "Aircond, paip, pembersihan, pembaikan, pindah rumah dan banyak lagi. Lihat penyedia tempatan yang disahkan di TolongLah, tonton hasil kerja mereka dalam video pendek, kemudian sembang, buat pesanan dan ikuti perkembangan dalam satu aplikasi.",
     "proButton": "Saya penyedia",
-    "reassure": "Percuma untuk pelanggan · Bayar terus kepada penyedia · Tiada komisen",
-    "screenHome": "Skrin utama aplikasi TolongLah",
-    "screenCategories": "Skrin kategori servis aplikasi TolongLah"
+    "reassure": "Percuma untuk pelanggan · Bayar terus kepada penyedia · Tiada komisen"
   },
   "cats": {
     "kicker": "Perkhidmatan",
@@ -53,18 +51,15 @@
     "steps": [
       {
         "title": "Pilih servis dan kawasan",
-        "body": "Pilih negara dan kawasan, kemudian lihat mengikut kategori atau cari terus, contohnya \"aircond\" atau \"tukang paip\".",
-        "alt": "Skrin utama TolongLah dengan carian dan kategori"
+        "body": "Pilih negara dan kawasan, kemudian lihat mengikut kategori atau cari terus, contohnya \"aircond\" atau \"tukang paip\"."
       },
       {
         "title": "Lihat hasil kerja, kemudian sembang",
-        "body": "Tonton video pendek dan siaran penyedia untuk melihat kerja yang pernah dibuat. Terangkan masalah, masa dan lokasi dalam sembang, dan setuju tentang skop serta sebut harga.",
-        "alt": "Skrin video pendek dan sembang TolongLah"
+        "body": "Tonton video pendek dan siaran penyedia untuk melihat kerja yang pernah dibuat. Terangkan masalah, masa dan lokasi dalam sembang, dan setuju tentang skop serta sebut harga."
       },
       {
         "title": "Pesan, ikuti dan sahkan siap",
-        "body": "Butiran pesanan menunjukkan sama ada penyedia sudah menerima kerja dan perkembangannya. Selepas siap, semak kerja, sahkan siap dan beri ulasan. Hanya pesanan yang disahkan siap boleh diulas.",
-        "alt": "Skrin butiran pesanan pelanggan TolongLah"
+        "body": "Butiran pesanan menunjukkan sama ada penyedia sudah menerima kerja dan perkembangannya. Selepas siap, semak kerja, sahkan siap dan beri ulasan. Hanya pesanan yang disahkan siap boleh diulas."
       }
     ]
   },
@@ -115,9 +110,7 @@
       }
     ],
     "cta": "Mohon jadi penyedia",
-    "ctaNote": "Aplikasi akan datang",
-    "altToday": "Skrin ruang kerja penjual TolongLah hari ini",
-    "altShop": "Skrin kedai penjual TolongLah"
+    "ctaNote": "Aplikasi akan datang"
   },
   "faq": {
     "kicker": "Soalan lazim",
@@ -152,8 +145,7 @@
   },
   "download": {
     "title": "TolongLah akan tiba di Google Play",
-    "body": "Tandakan halaman ini. Pautan muat turun akan diletakkan di sini apabila aplikasi dilancarkan.",
-    "alt": "Skrin butiran pesanan TolongLah"
+    "body": "Tandakan halaman ini. Pautan muat turun akan diletakkan di sini apabila aplikasi dilancarkan."
   },
   "footer": {
     "about": "Platform servis tempatan untuk Malaysia, Singapura dan Brunei. Cari penyedia disahkan dan lihat hasil kerja dahulu.",
@@ -165,5 +157,13 @@
     "delete": "Padam akaun",
     "contact": "Hubungi kami",
     "rights": "© 2026 LUCKY GRIND IT · Malaysia"
+  },
+  "screens": {
+    "home": "Skrin utama aplikasi TolongLah: carian, kawasan servis, kategori dan pro disahkan berdekatan",
+    "search": "Hasil carian TolongLah: pro aircond disahkan di Petaling Jaya dengan harga permulaan",
+    "shop": "Halaman kedai pro dalam TolongLah: servis dan harga, butang chat dan tempah",
+    "chat": "Chat dengan pro dalam TolongLah, dengan peringatan keselamatan bahawa bayaran dirunding terus",
+    "booking": "Menempah servis dalam TolongLah: servis, lokasi, masa dan alamat peribadi",
+    "workbench": "Meja kerja penjual TolongLah: permintaan baharu, tempahan hari ini dan pesanan seterusnya"
   }
 }

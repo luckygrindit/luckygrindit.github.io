@@ -24,9 +24,7 @@
     "title": "Find verified providers nearby. See their work first.",
     "subtitle": "Air-cond, plumbing, cleaning, repairs, moving and more. Browse verified local providers on TolongLah, watch their work in short videos, then chat, order and follow progress in one app.",
     "proButton": "I'm a provider",
-    "reassure": "Free for customers · Pay the provider directly · No commission",
-    "screenHome": "TolongLah app home screen",
-    "screenCategories": "TolongLah app service categories screen"
+    "reassure": "Free for customers · Pay the provider directly · No commission"
   },
   "cats": {
     "kicker": "Services",
@@ -53,18 +51,15 @@
     "steps": [
       {
         "title": "Choose a service and area",
-        "body": "Pick your country and area, then browse by category or search for what you need, like \"air-cond\" or \"plumber\".",
-        "alt": "TolongLah home screen with search and categories"
+        "body": "Pick your country and area, then browse by category or search for what you need, like \"air-cond\" or \"plumber\"."
       },
       {
         "title": "See their work, then chat",
-        "body": "Watch providers' short videos and posts to see jobs they've done. Explain the job, time and place in chat, and agree on the scope and quote.",
-        "alt": "TolongLah short video and chat screens"
+        "body": "Watch providers' short videos and posts to see jobs they've done. Explain the job, time and place in chat, and agree on the scope and quote."
       },
       {
         "title": "Order, follow and confirm",
-        "body": "Order details show whether the provider has accepted and how the job is going. When it's done, check the work, confirm completion and leave a review. Only confirmed orders can be reviewed.",
-        "alt": "TolongLah customer order details screen"
+        "body": "Order details show whether the provider has accepted and how the job is going. When it's done, check the work, confirm completion and leave a review. Only confirmed orders can be reviewed."
       }
     ]
   },
@@ -115,9 +110,7 @@
       }
     ],
     "cta": "Apply to be a provider",
-    "ctaNote": "App coming soon",
-    "altToday": "TolongLah seller workspace today screen",
-    "altShop": "TolongLah seller shop screen"
+    "ctaNote": "App coming soon"
   },
   "faq": {
     "kicker": "FAQ",
@@ -152,8 +145,7 @@
   },
   "download": {
     "title": "TolongLah is coming soon to Google Play",
-    "body": "Bookmark this page. The download link will be here when the app is live.",
-    "alt": "TolongLah order details screen"
+    "body": "Bookmark this page. The download link will be here when the app is live."
   },
   "footer": {
     "about": "Local services platform for Malaysia, Singapore and Brunei. Find verified providers and see their work first.",
@@ -224,5 +216,13 @@
       "legal": "Legal",
       "rights": "© 2026 LUCKY GRIND IT · Malaysia"
     }
+  },
+  "screens": {
+    "home": "TolongLah app home screen: search, service area, categories and verified providers nearby",
+    "search": "TolongLah search results: verified air-cond providers in Petaling Jaya with starting prices",
+    "shop": "A provider's shop page in TolongLah: services and prices, chat and book buttons",
+    "chat": "TolongLah chat with a provider, with the safety reminder that payment is agreed directly",
+    "booking": "Booking a service in TolongLah: service, location, time and private address",
+    "workbench": "TolongLah seller workspace: today's new requests, bookings and next order"
   }
 }

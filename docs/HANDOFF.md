@@ -2,6 +2,12 @@
 
 新的记录写在最上面。
 
+## 2026-12-10 · Claude Code · W1 换成真实 App 截图
+
+- TolongLah 页三种语言、公司首页都改用 App 1.0.22 的真实 widget 截图（假资料、无评分），18 张在 `src/assets/screens/app/<画面>-<en|ms|zh>.png`：home、search、shop、chat、booking、workbench。旧的设计图 `tl-*.png` 已删。
+- 重跑：`powershell -ExecutionPolicy Bypass -File tools/app-screens/capture.ps1`（`-Ref <commit>` 指定 App 版本）。脚本用 `git archive` 导出 App 到临时文件夹再跑 `tools/app-screens/website_screens_test.dart`，不碰 App 仓库。App 页面改了以后，这个测试可能要跟着改 override。
+- alt 文字在 i18n 的 `screens`。细节、已知问题见 `docs/REPORT.md`。没推送。
+
 ## 2026-12-09 · Claude Code · 默认语言改成英文
 
 - 语言按钮顺序统一为 English、Bahasa Melayu、中文（`src/i18n/index.js` 的 `tlLangs`）。
@@ -63,8 +69,7 @@ App 和 Google Play 都连到这些网址，内容和网址都不能改：
 - 如果以后老板要求改法律页，改完要同时更新 `scripts/legacy-files.json` 里的指纹，否则发布会被挡下。
 
 ### 还没做的事
-1. **换成展示账号的真实截图**。现在用的是 `TolongLah-Flutter/docs/design/` 的设计图，里面有「Mr. testing」「TESTING 2」等示范资料，短视频和帖子画面中间还是占位字。所以首屏用的是首页加服务分类，没放短视频。换图：把新 PNG 放进 `src/assets/screens/`，用同样的文件名覆盖。
-2. **英文和马来文页面换成对应语言的 App 截图**。现在三种语言都用中文截图。需要在 `[...lang].astro` 按 `lang` 选图（例如 `tl-home-en.png`），并更新 i18n 里的 alt 文字。
+1. ~~换成真实截图、按语言选图~~：2026-12-10 W1 已做（见最上面一条）。还缺短视频画面，见 `docs/REPORT.md` 第 4 节。
 3. **上架后把「即将推出」换成 Google Play 链接**。在 `src/i18n/index.js` 的 `playUrls` 加上 TolongLah（`com.tolonglah.app`）和 SaveToday（`com.luckygrindit.savetoday`）的网址，再给 `PlayBadge` 传 `href`。位置：TolongLah 页的首屏、卖家区按钮、下载区，以及公司首页的两张 App 卡片。
 4. **会员价钱确定后再加上**。现在只写「固定月费、0% 抽成、新卖家 30 天免费试用、不自动扣款」。价钱加在 `seller` 那段（三种语言），新加坡和文莱的价钱也要一起定。
 

@@ -7,13 +7,10 @@ import PlayBadge from '../../components/PlayBadge.astro';
 import Icon from '../../components/Icon.astro';
 import { dictionaries, tlLangs, tlPath, langTags, legalPath } from '../../i18n/index.js';
 
-import scrHome from '../../assets/screens/tl-home.png';
-import scrVideos from '../../assets/screens/tl-videos.png';
-import scrCategories from '../../assets/screens/tl-categories.png';
-import scrChat from '../../assets/screens/tl-chat.png';
-import scrOrder from '../../assets/screens/tl-order.png';
-import scrSellerToday from '../../assets/screens/tl-seller-today.png';
-import scrSellerShop from '../../assets/screens/tl-seller-shop.png';
+import type { ImageMetadata } from 'astro';
+
+// Real App screens (TolongLah 1.0.22, fake data), one set per language: tools/app-screens/capture.ps1.
+const screenFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/screens/app/*.png', { eager: true });
 
 export function getStaticPaths() {
   return [
@@ -33,7 +30,17 @@ const categories = [
 ] as const;
 const trustIcons = ['shield', 'license', 'sos', 'flag', 'wallet'] as const;
 const sellerIcons = ['video', 'shop', 'gift'] as const;
-const stepScreens = [[scrHome], [scrVideos, scrChat], [scrOrder]];
+type Screen = 'home' | 'search' | 'shop' | 'chat' | 'booking' | 'workbench';
+const shot = (name: Screen) => {
+  const file = screenFiles[`../../assets/screens/app/${name}-${lang}.png`];
+  if (!file) throw new Error(`Missing App screenshot ${name}-${lang}.png`);
+  return { src: file.default, alt: t.screens[name] };
+};
+const scr = {
+  home: shot('home'), search: shot('search'), shop: shot('shop'),
+  chat: shot('chat'), booking: shot('booking'), workbench: shot('workbench'),
+};
+const stepScreens = [[scr.search], [scr.shop, scr.chat], [scr.booking]];
 ---
 <Base
   lang={langTags[lang]}
@@ -63,8 +70,8 @@ const stepScreens = [[scrHome], [scrVideos, scrChat], [scrOrder]];
           <p class="reassure"><Icon name="check" size={18} />{t.hero.reassure}</p>
         </div>
         <div class="hero-phones" aria-hidden="false">
-          <PhoneFrame class="ph-back" src={scrCategories} alt={t.hero.screenCategories} maxWidth={260} sizes="(max-width: 40rem) 42vw, 260px" priority />
-          <PhoneFrame class="ph-front" src={scrHome} alt={t.hero.screenHome} maxWidth={290} sizes="(max-width: 40rem) 46vw, 290px" priority />
+          <PhoneFrame class="ph-back" src={scr.chat.src} alt={scr.chat.alt} maxWidth={260} sizes="(max-width: 40rem) 42vw, 260px" priority />
+          <PhoneFrame class="ph-front" src={scr.home.src} alt={scr.home.alt} maxWidth={290} sizes="(max-width: 40rem) 46vw, 290px" priority />
         </div>
       </div>
     </section>
@@ -99,8 +106,8 @@ const stepScreens = [[scrHome], [scrVideos, scrChat], [scrOrder]];
           {t.how.steps.map((s: any, i: number) => (
             <li class:list={['step', { flip: i % 2 === 1 }]}>
               <div class:list={['step-media', { pair: stepScreens[i].length > 1 }]}>
-                {stepScreens[i].map((src, j) => (
-                  <PhoneFrame src={src} alt={j === 0 ? s.alt : ''} maxWidth={250} sizes="(max-width: 40rem) 44vw, 250px" />
+                {stepScreens[i].map((screen) => (
+                  <PhoneFrame src={screen.src} alt={screen.alt} maxWidth={250} sizes="(max-width: 40rem) 44vw, 250px" />
                 ))}
               </div>
               <div class="step-copy">
@@ -157,8 +164,8 @@ const stepScreens = [[scrHome], [scrVideos, scrChat], [scrOrder]];
           </div>
         </div>
         <div class="seller-phones">
-          <PhoneFrame class="sp-a" src={scrSellerToday} alt={t.seller.altToday} maxWidth={260} sizes="(max-width: 40rem) 44vw, 260px" />
-          <PhoneFrame class="sp-b" src={scrSellerShop} alt={t.seller.altShop} maxWidth={260} sizes="(max-width: 40rem) 44vw, 260px" />
+          <PhoneFrame class="sp-a" src={scr.workbench.src} alt={scr.workbench.alt} maxWidth={260} sizes="(max-width: 40rem) 44vw, 260px" />
+          <PhoneFrame class="sp-b" src={scr.shop.src} alt={scr.shop.alt} maxWidth={260} sizes="(max-width: 40rem) 44vw, 260px" />
         </div>
       </div>
     </section>
@@ -194,7 +201,7 @@ const stepScreens = [[scrHome], [scrVideos, scrChat], [scrOrder]];
             <PlayBadge small={t.play.small} label={t.play.soon} tone="light" />
           </div>
           <div class="dl-phone">
-            <PhoneFrame src={scrOrder} alt={t.download.alt} maxWidth={250} sizes="(max-width: 40rem) 60vw, 250px" />
+            <PhoneFrame src={scr.home.src} alt={scr.home.alt} maxWidth={250} sizes="(max-width: 40rem) 60vw, 250px" />
           </div>
         </div>
       </div>
