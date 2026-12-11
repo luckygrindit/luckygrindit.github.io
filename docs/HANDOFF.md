@@ -2,6 +2,13 @@
 
 新的记录写在最上面。
 
+## 2026-12-11 · Claude Code · T49 接住 App 分享链接 + assetlinks
+
+- App 1.0.24 起分享链接是 `https://luckygrindit.github.io/tolonglah/#post-<id>` / `#video-<id>`（旧 netlify 网址已删）。
+- `src/components/SharedLink.astro`：网址有这种 # 才显示卡片（id 只接受 A-Z a-z 0-9 _ -）。Android：「在 TolongLah App 打开」= `intent://app/post/<id>`（或 `app/video?id=<id>`）`#Intent;scheme=tolonglah;package=com.tolonglah.app`，没装 App 就跳 Google Play；非 Android 隐藏这个按钮，显示「只有 Android 版」。`/tolonglah/`（英文）上按浏览器语言选 en/ms/zh，`/ms/`、`/zh/` 用自己的语言。文字在 i18n 的 `shared`，Play 网址在 `playUrls.tolonglah`。
+- `public/.well-known/assetlinks.json`：com.tolonglah.app，Play 应用签名 D6:CD…C3:AB + 上传钥匙 5A:58…29:F8。`check:urls` 也检查它。
+- 页面其他地方的「即将推出」按钮没改。
+
 ## 2026-12-10 · Claude Code · W1 换成真实 App 截图
 
 - TolongLah 页三种语言、公司首页都改用 App 1.0.22 的真实 widget 截图（假资料、无评分），18 张在 `src/assets/screens/app/<画面>-<en|ms|zh>.png`：home、search、shop、chat、booking、workbench。旧的设计图 `tl-*.png` 已删。

@@ -224,5 +224,16 @@
     "chat": "TolongLah chat with a provider, with the safety reminder that payment is agreed directly",
     "booking": "Booking a service in TolongLah: service, location, time and private address",
     "workbench": "TolongLah seller workspace: today's new requests, bookings and next order"
+  },
+  "shared": {
+    "post": "Shared post",
+    "video": "Shared video",
+    "title": "Open this in the TolongLah App",
+    "body": "Someone shared a TolongLah post or video with you. It opens in the App.",
+    "open": "Open in TolongLah App",
+    "playSmall": "Get it on",
+    "play": "Google Play",
+    "noApp": "No App yet? Get it on Google Play, then open this link again.",
+    "android": "The TolongLah App is for Android. Open this link on your Android phone."
   }
 }

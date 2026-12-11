@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import PhoneFrame from '../../components/PhoneFrame.astro';
 import PlayBadge from '../../components/PlayBadge.astro';
 import Icon from '../../components/Icon.astro';
+import SharedLink from '../../components/SharedLink.astro';
 import { dictionaries, tlLangs, tlPath, langTags, legalPath } from '../../i18n/index.js';
 
 import type { ImageMetadata } from 'astro';
@@ -56,6 +57,9 @@ const stepScreens = [[scr.search], [scr.shop, scr.chat], [scr.booking]];
   <Header t={t} lang={lang} />
 
   <main id="main">
+    <!-- 0. Share link from the App (#post-<id> / #video-<id>), hidden otherwise -->
+    <SharedLink lang={lang} />
+
     <!-- 1. Hero -->
     <section class="hero">
       <div class="wrap hero-grid">

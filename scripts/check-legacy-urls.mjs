@@ -24,7 +24,7 @@ for (const { path, sha256 } of files) {
 }
 
 // New pages that must exist as well.
-for (const path of ['index.html', 'tolonglah/index.html', 'tolonglah/en/index.html', 'tolonglah/ms/index.html', 'tolonglah/zh/index.html', 'neonsnake/privacy/index.html', 'robots.txt', 'sitemap-index.xml']) {
+for (const path of ['index.html', 'tolonglah/index.html', 'tolonglah/en/index.html', 'tolonglah/ms/index.html', 'tolonglah/zh/index.html', 'neonsnake/privacy/index.html', '.well-known/assetlinks.json', 'robots.txt', 'sitemap-index.xml']) {
   if (existsSync(new URL(path, dist))) console.log(`ok       /${path}`);
   else { console.error(`MISSING  /${path}`); failed++; }
 }

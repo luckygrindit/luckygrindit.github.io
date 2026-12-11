@@ -165,5 +165,16 @@
     "chat": "TolongLah 和师傅聊天，上方有「价钱和付款由双方直接谈」的安全提醒",
     "booking": "TolongLah 下单：选服务、地点、时间，填写只给接单师傅看的地址",
     "workbench": "TolongLah 卖家工作台：今天的新请求、预约和下一张订单"
+  },
+  "shared": {
+    "post": "分享的帖子",
+    "video": "分享的视频",
+    "title": "在 TolongLah App 里打开",
+    "body": "有人和你分享了 TolongLah 的帖子或视频，要在 App 里看。",
+    "open": "在 TolongLah App 打开",
+    "playSmall": "下载",
+    "play": "Google Play",
+    "noApp": "还没有 App？先到 Google Play 下载，再打开这个链接一次。",
+    "android": "TolongLah App 只有 Android 版，请用 Android 手机打开这个链接。"
   }
 }

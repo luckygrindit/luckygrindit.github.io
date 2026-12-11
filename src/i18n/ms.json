@@ -165,5 +165,16 @@
     "chat": "Chat dengan pro dalam TolongLah, dengan peringatan keselamatan bahawa bayaran dirunding terus",
     "booking": "Menempah servis dalam TolongLah: servis, lokasi, masa dan alamat peribadi",
     "workbench": "Meja kerja penjual TolongLah: permintaan baharu, tempahan hari ini dan pesanan seterusnya"
+  },
+  "shared": {
+    "post": "Hantaran dikongsi",
+    "video": "Video dikongsi",
+    "title": "Buka dalam App TolongLah",
+    "body": "Seseorang berkongsi hantaran atau video TolongLah dengan anda. Ia dibuka dalam App.",
+    "open": "Buka dalam App TolongLah",
+    "playSmall": "Dapatkan di",
+    "play": "Google Play",
+    "noApp": "Belum ada App? Dapatkan di Google Play, kemudian buka pautan ini sekali lagi.",
+    "android": "App TolongLah untuk Android. Buka pautan ini di telefon Android anda."
   }
 }

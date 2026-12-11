@@ -1,0 +1,94 @@
+---
+// Shown only when the page is opened from an App share link:
+//   https://luckygrindit.github.io/tolonglah/#post-<id>  or  #video-<id>
+// On Android it offers "Open in TolongLah App" (intent link, falls back to Google Play)
+// and the Google Play button. Hidden for every other visit.
+// The default page (/tolonglah/) is English, which is where share links land, so the
+// text follows the browser's language there; /ms/ and /zh/ keep their own language.
+import { dictionaries, playUrls } from '../i18n/index.js';
+
+interface Props { lang: string }
+const { lang } = Astro.props;
+const texts = { en: dictionaries.en.shared, ms: dictionaries.ms.shared, zh: dictionaries.zh.shared };
+const t = texts[lang as keyof typeof texts];
+const config = JSON.stringify({ lang, texts, play: playUrls.tolonglah });
+---
+<section class="shared" id="shared" hidden aria-labelledby="shared-title">
+  <div class="wrap">
+    <div class="card">
+      <p class="kind" data-t="post">{t.post}</p>
+      <h2 id="shared-title" data-t="title">{t.title}</h2>
+      <p class="body" data-t="body">{t.body}</p>
+      <div class="actions">
+        <a class="btn btn-red open" data-open href={playUrls.tolonglah} data-t="open">{t.open}</a>
+        <a class="play" href={playUrls.tolonglah} rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.4c-.3.3-.4.7-.4 1.2v16.8c0 .5.1.9.4 1.2l9.4-9.6-9.4-9.6zm10.6 8.4 2.6-2.6L5.9 1.6c-.3-.2-.6-.2-.9-.2l10.2 9.4zm0 2.4L5 22.6c.3 0 .6 0 .9-.2l11.9-6.6-2.6-2.6zm5.1-2.9-2.8-1.6-2.9 2.9 2.9 2.9 2.8-1.6c.9-.5.9-1.9 0-2.6z"/></svg>
+          <span class="txt"><small data-t="playSmall">{t.playSmall}</small><strong data-t="play">{t.play}</strong></span>
+        </a>
+      </div>
+      <p class="note" data-t="noApp">{t.noApp}</p>
+    </div>
+  </div>
+</section>
+
+<script is:inline define:vars={{ config }}>
+  (function () {
+    var m = /^#(post|video)-([A-Za-z0-9_-]{1,80})$/.exec(location.hash);
+    var box = document.getElementById('shared');
+    if (!m || !box) return;
+    var c = JSON.parse(config);
+    var kind = m[1], id = m[2];
+    var lang = c.lang;
+    if (lang === 'en') {
+      var prefs = navigator.languages || [navigator.language || ''];
+      for (var i = 0; i < prefs.length; i++) {
+        var p = String(prefs[i]).toLowerCase();
+        if (p.indexOf('zh') === 0) { lang = 'zh'; break; }
+        if (p.indexOf('ms') === 0 || p.indexOf('id') === 0) { lang = 'ms'; break; }
+        if (p.indexOf('en') === 0) break;
+      }
+    }
+    var t = c.texts[lang] || c.texts.en;
+    box.querySelectorAll('[data-t]').forEach(function (el) {
+      var key = el.getAttribute('data-t');
+      if (key === 'post') key = kind;
+      if (t[key]) el.textContent = t[key];
+    });
+    var open = box.querySelector('[data-open]');
+    var note = box.querySelector('.note');
+    if (/Android/i.test(navigator.userAgent)) {
+      var path = kind === 'post' ? 'app/post/' + id : 'app/video?id=' + id;
+      open.href = 'intent://' + path + '#Intent;scheme=tolonglah;package=com.tolonglah.app;S.browser_fallback_url='
+        + encodeURIComponent(c.play) + ';end';
+    } else {
+      open.remove();
+      note.textContent = t.android;
+    }
+    if (lang !== c.lang) box.lang = lang === 'zh' ? 'zh-CN' : lang;
+    box.hidden = false;
+  })();
+</script>
+
+<style>
+  .shared { padding-block: 1.25rem 0; background: var(--warm); }
+  .card {
+    padding: clamp(1.25rem, 4vw, 2rem);
+    border: 1px solid var(--line); border-radius: 1.5rem; background: #fff;
+    box-shadow: 0 6px 24px rgb(0 0 0 / .06);
+  }
+  .kind { color: var(--red); font-size: .875rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+  h2 { margin-top: .35rem; font-size: clamp(1.4rem, 4vw, 2rem); line-height: 1.15; }
+  .body { margin-top: .6rem; max-width: 40rem; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 1.25rem; }
+  .open { min-height: 3.5rem; border-radius: .9rem; }
+  .play {
+    display: inline-flex; align-items: center; gap: .7rem;
+    min-height: 3.5rem; padding: .45rem 1.35rem .45rem 1rem;
+    border-radius: .9rem; background: var(--ink); color: #fff; text-decoration: none; line-height: 1.15;
+  }
+  .play:hover { background: #2c3236; }
+  .play svg { width: 1.55rem; height: 1.55rem; flex: none; }
+  .play small { display: block; font-size: .72rem; opacity: .8; }
+  .play strong { display: block; font-size: 1.05rem; }
+  .note { margin-top: 1rem; color: var(--muted); font-size: .9rem; }
+</style>
