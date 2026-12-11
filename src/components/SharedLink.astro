@@ -1,8 +1,9 @@
 ---
 // Shown only when the page is opened from an App share link:
-//   https://luckygrindit.github.io/tolonglah/#post-<id>  or  #video-<id>
+//   https://luckygrindit.github.io/tolonglah/#post-<id>, #video-<id> or #shop-<seller id> (T53)
 // On Android it offers "Open in TolongLah App" (intent link, falls back to Google Play)
 // and the Google Play button. Hidden for every other visit.
+// A shop link shows only generic text: the site has no keys and reads no data, so no shop name or photo.
 // The default page (/tolonglah/) is English, which is where share links land, so the
 // text follows the browser's language there; /ms/ and /zh/ keep their own language.
 import { dictionaries, playUrls } from '../i18n/index.js';
@@ -33,7 +34,7 @@ const config = JSON.stringify({ lang, texts, play: playUrls.tolonglah });
 
 <script is:inline define:vars={{ config }}>
   (function () {
-    var m = /^#(post|video)-([A-Za-z0-9_-]{1,80})$/.exec(location.hash);
+    var m = /^#(post|video|shop)-([A-Za-z0-9_-]{1,80})$/.exec(location.hash);
     var box = document.getElementById('shared');
     if (!m || !box) return;
     var c = JSON.parse(config);
@@ -52,12 +53,15 @@ const config = JSON.stringify({ lang, texts, play: playUrls.tolonglah });
     box.querySelectorAll('[data-t]').forEach(function (el) {
       var key = el.getAttribute('data-t');
       if (key === 'post') key = kind;
+      else if (kind === 'shop' && /^(title|body|open)$/.test(key)) key = 'shop' + key.charAt(0).toUpperCase() + key.slice(1);
       if (t[key]) el.textContent = t[key];
     });
     var open = box.querySelector('[data-open]');
     var note = box.querySelector('.note');
     if (/Android/i.test(navigator.userAgent)) {
-      var path = kind === 'post' ? 'app/post/' + id : 'app/video?id=' + id;
+      var path = kind === 'post' ? 'app/post/' + id
+        : kind === 'shop' ? 'app/seller/' + id + '?from=link'
+        : 'app/video?id=' + id;
       open.href = 'intent://' + path + '#Intent;scheme=tolonglah;package=com.tolonglah.app;S.browser_fallback_url='
         + encodeURIComponent(c.play) + ';end';
     } else {

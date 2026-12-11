@@ -169,6 +169,10 @@
   "shared": {
     "post": "Hantaran dikongsi",
     "video": "Video dikongsi",
+    "shop": "Kedai dikongsi",
+    "shopTitle": "Buka kedai ini dalam App TolongLah",
+    "shopBody": "Penyedia servis TolongLah yang disahkan berkongsi kedai mereka dengan anda. Lihat servis dan hasil kerja, sembang dan tempah dalam App.",
+    "shopOpen": "Buka kedai dalam App TolongLah",
     "title": "Buka dalam App TolongLah",
     "body": "Seseorang berkongsi hantaran atau video TolongLah dengan anda. Ia dibuka dalam App.",
     "open": "Buka dalam App TolongLah",

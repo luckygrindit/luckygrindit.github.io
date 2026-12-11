@@ -169,6 +169,10 @@
   "shared": {
     "post": "分享的帖子",
     "video": "分享的视频",
+    "shop": "分享的店铺",
+    "shopTitle": "在 TolongLah App 打开这个店铺",
+    "shopBody": "一位 TolongLah 认证师傅和你分享了店铺。在 App 里看服务和作品、聊天、预约。",
+    "shopOpen": "在 TolongLah App 打开店铺",
     "title": "在 TolongLah App 里打开",
     "body": "有人和你分享了 TolongLah 的帖子或视频，要在 App 里看。",
     "open": "在 TolongLah App 打开",

@@ -228,6 +228,10 @@
   "shared": {
     "post": "Shared post",
     "video": "Shared video",
+    "shop": "Shared shop",
+    "shopTitle": "Open this shop in the TolongLah App",
+    "shopBody": "A verified TolongLah service provider shared their shop with you. See their services and work, chat and book in the App.",
+    "shopOpen": "Open shop in TolongLah App",
     "title": "Open this in the TolongLah App",
     "body": "Someone shared a TolongLah post or video with you. It opens in the App.",
     "open": "Open in TolongLah App",
