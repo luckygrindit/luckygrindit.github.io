@@ -22,7 +22,7 @@ const apps = [
   },
   {
     key: 'savetoday', name: 'SaveToday', icon: iconST, screen: scrST, dark: false, fit: 'contain', accent: '#0B7A4B', tint: '#E6F3EC',
-    play: undefined, privacy: '/savetoday/privacy/', more: undefined,
+    play: playUrls.savetoday, privacy: '/savetoday/privacy/', more: undefined,
   },
   {
     key: 'neonsnake', name: 'Neon Snake', icon: iconNS, screen: scrNS, dark: true, fit: 'cover', accent: '#14C46A', tint: '#E3F7EC',
@@ -131,6 +131,7 @@ const apps = [
       </nav>
       <nav aria-label="SaveToday">
         <h2>SaveToday</h2>
+        <a href={playUrls.savetoday} rel="noopener">Google Play</a>
         <a href="/savetoday/privacy/">Privacy policy</a>
         <a href="/savetoday/delete-data/">Delete SaveToday data</a>
       </nav>
