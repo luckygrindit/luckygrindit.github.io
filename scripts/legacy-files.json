@@ -1,5 +1,5 @@
 {
-  "note": "Legal and legacy files served from public/ that must reach dist/ byte for byte unchanged. Hashes of commit d914333, except the three TolongLah legal pages, whose language buttons were reordered (English, Bahasa Melayu, 中文) on 2026-12-09, and all three legal pages, updated again on 2026-12-12 (T54: chat records, account deletion, shop share links, price currency), and all three legal pages updated on 2026-12-13 (T60: 30-day wait after an order is completed or cancelled), and all three legal pages updated on 2027-01-01 (plans and purchase records, company registration documents; effective 2027-01-01).",
+  "note": "Legal and legacy files served from public/ that must reach dist/ byte for byte unchanged. Hashes of commit d914333, except the three TolongLah legal pages, whose language buttons were reordered (English, Bahasa Melayu, 中文) on 2026-12-09, and all three legal pages, updated again on 2026-12-12 (T54: chat records, account deletion, shop share links, price currency), and all three legal pages updated on 2026-12-13 (T60: 30-day wait after an order is completed or cancelled), and all three legal pages updated on 2027-01-01 (plans and purchase records, company registration documents; effective 2027-01-01), and the privacy page updated on 2027-01-02 (translation with Google ML Kit; effective 2027-01-02).",
   "files": [
     {
       "path": "savetoday/delete-data/index.html",
@@ -35,7 +35,7 @@
     },
     {
       "path": "tolonglah/privacy/index.html",
-      "sha256": "5c4f3dcc314e4c4533791d129f3e00fd5af70e3761355af8e92274f3a8bf5bfe"
+      "sha256": "83607031cad7c2e6b883f1b4b54ee295a47173bd5801b3e92bf885074e454c95"
     },
     {
       "path": "tolonglah/terms/index.html",
