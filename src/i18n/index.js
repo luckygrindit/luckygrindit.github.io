@@ -17,6 +17,7 @@ export const legalPath = (page, lang) => `/tolonglah/${page}/?lang=${lang}#${lan
 
 export const playUrls = {
   neonsnake: 'https://play.google.com/store/apps/details?id=com.yourgame.snake',
+  savetoday: 'https://play.google.com/store/apps/details?id=com.luckygrindit.savetoday',
   tolonglah: 'https://play.google.com/store/apps/details?id=com.tolonglah.app',
 };
 
